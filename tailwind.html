@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+<link rel="stylesheet" href="style.css">
+    <style type="text/tailwindcss">
+
+        
+    @theme {
+        --color-brand: #16a34a;
+        --radius-card: 20px;
+    }
+
+</style>
+
+</style>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+
+<header class="bg-blue-600 text-white p-5">
+
+    <nav class="flex flex-col md:flex-row gap-5">
+        <a href="#">მთავარი</a>
+        <a href="#">პროდუქტები</a>
+        <a href="#">ჩვენ შესახებ</a>
+        <a href="#">კონტაქტი</a>
+    </nav>
+
+    <p class="hidden md:block mt-4">
+        კეთილი იყოს თქვენი მობრძანება ჩვენს საიტზე!
+    </p>
+
+</header>
+
+
+
+    <main class="p-8">
+
+    <h1 class="text-3xl font-bold text-center mb-6">
+        კომპიუტერის ნაწილები
+    </h1>
+
+    <section class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <article class="group p-5 border border-brand rounded-card shadow-md">
+
+    <h2 class="font-bold text-xl group-hover:text-brand">
+        პროცესორი
+    </h2>
+
+    <p>Intel Core i7</p>
+
+    <span class="inline-block animate-[arrowMove_1s_infinite]">
+    →
+</span>
+
+</article>
+
+        <article class="p-5 border rounded-xl shadow-md">
+            <h2 class="font-bold text-xl">ვიდეოკარტა</h2>
+            <p>Nvidia RTX 4060</p>
+        </article>
+
+        <article class="p-5 border rounded-xl shadow-md">
+            <h2 class="font-bold text-xl">ოპერატიული მეხსიერება</h2>
+            <p>16GB RAM</p>
+        </article>
+
+    </section>
+
+   <button class="bg-brand text-white p-3 rounded-card mt-5
+               hover:bg-blue-800
+               focus:ring-4 focus:ring-blue-300
+               disabled:bg-gray-400 disabled:cursor-not-allowed">
+    მეტის ნახვა
+</button>
+
+<button disabled class="bg-blue-600 text-white p-3 rounded-xl mt-5
+                        hover:bg-blue-800
+                        focus:ring-4 focus:ring-blue-300
+                        disabled:bg-gray-400 disabled:cursor-not-allowed">
+    მეტის ნახვა
+</button>
+
+</main>
+
+<!-- Mobile-first ნიშნავს რომ თავდაპირველად სტილს ვწერთ პატარა ეკრანებისთვის შემდეგ კი ვარგებთ უფრო დიდ ეკრანებს -->
+
+
+
+ <!-- ფოკუსის სტილი არ უნდა ამოვიღოთ რადგან კლავიატურით მოსარგებლე მომხმარებელმა უნდა დაინახოს რომელ ელემენტზე დგას. -->
+
+<!--
+Tailwind-ზე გადავიტანე ბარათების გაფორმება, განლაგება, ნავიგაცია, ფერები და ღილაკების მდგომარეობები
+ჩვეულებრივ CSS-ში დავტოვე @keyframes ანიმაცია რადგან მისი საშუალებით მოძრაობის ეტაპების განსაზღვრა უფრო მოსახერხებელია.
+-->
+
+</body>
+</html>
